@@ -1,0 +1,12 @@
+# R session and workspace files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local datasets and intermediate CSV files
+data/*.csv
+data/**/*.csv
+
+# Temporary files
+*.tmp
+*.log
